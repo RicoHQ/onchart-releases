@@ -14,7 +14,7 @@ The installer includes the [complete changelog](https://github.com/RicoHQ/onchar
 - [V3 portable package](https://github.com/RicoHQ/onchart-releases/releases/download/v3.22.8/ONCHART_v3.22.8-portable.zip)
 
 Historical packages retain their original bytes and curated version labels. Older binaries may show their pre-renumbering version text. Each historical release records its changes, original validation limitations and checksum; archive publication does not establish its original publication date or certify live game compatibility.
-
+ 
 Private application source, backend credentials and signing keys are kept separately. Future versions require maintainer packaging, signing and publication; the launcher installs signed updates automatically when enabled. No background Windows service is installed.
 
 This public repository contains compiled downloads, release notes and signed update metadata. Development source and release automation are private. GitHub-generated source ZIP/TAR links contain only this documentation and metadata.
